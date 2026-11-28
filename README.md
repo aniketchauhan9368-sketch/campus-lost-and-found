@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # The Campus Lost and Found Portal
 
 A web application where college students can **report lost items, report found items, search the listings, get "Potential Match" suggestions, and mark items as recovered**. An administrator can manage users and reports.
@@ -181,3 +182,7 @@ Resolved items are removed from the public lists and counted in the statistics. 
 - Notifications appear inside the portal only (no email or SMS).
 - Uploaded images are stored on the server's disk (`public/uploads`).
 - For a real deployment you would add HTTPS, a stronger rate limiter and email verification.
+=======
+# campus-lost-and-found
+Campus Lost and Found Portal -BCA Project
+>>>>>>> 2c111cdcbf014192d2e72c1ebbb91b8603b19820
