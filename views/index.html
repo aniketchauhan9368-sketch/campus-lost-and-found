@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Lost and Found Portal</title>
+  <meta name="description" content="Campus Lost and Found Portal - report lost items, share found items and reconnect with your belongings.">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="home">
+<div id="navbar"></div>
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>Lost Something on Campus? Let's Find It.</h1>
+        <p class="hero-sub">A simple and smart campus platform to report lost belongings, share found items, and reconnect students with their possessions.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/report-lost">Report Lost Item</a>
+          <a class="btn btn-outline" href="/report-found">Report Found Item</a>
+        </div>
+        <form class="search-bar" id="homeSearch" role="search">
+          <label class="sr-only" for="homeQ">Search lost and found items</label>
+          <input id="homeQ" type="search" placeholder="Search for a calculator, ID card, bottle..." autocomplete="off">
+          <label class="sr-only" for="homeCategory">Category</label>
+          <select id="homeCategory" class="inline-input" style="width:auto;border:0;background:var(--mist)"></select>
+          <button class="btn btn-accent" type="submit">Search</button>
+        </form>
+      </div>
+      <div class="ticket-stack" aria-hidden="true">
+        <div class="ticket ticket-lost">
+          <div class="ticket-main"><span class="chip chip-lost">Lost</span><h3>Black Casio calculator</h3><p>Exam Hall B &middot; reported 3 days ago</p></div>
+          <div class="ticket-stub"><span>LOST</span></div>
+        </div>
+        <div class="match-pill">Potential Match &middot; 90% similar</div>
+        <div class="ticket ticket-found">
+          <div class="ticket-main"><span class="chip chip-found">Found</span><h3>Black scientific calculator</h3><p>Exam Hall B corridor &middot; reported 2 days ago</p></div>
+          <div class="ticket-stub"><span>FOUND</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><h2>Recently reported</h2><p>The newest reports from students across the campus.</p></div></div>
+      <div class="recent-list" id="recentList"><p class="muted">Loading...</p></div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head"><div><h2>Latest lost items</h2><p>Have you seen any of these?</p></div><a class="btn btn-outline btn-sm" href="/lost-items">View all lost items</a></div>
+      <div class="grid-cards" id="latestLost"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div><h2>Latest found items</h2><p>Is one of these yours?</p></div><a class="btn btn-outline btn-sm" href="/found-items">View all found items</a></div>
+      <div class="grid-cards" id="latestFound"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head"><div><h2>How it works</h2><p>Four steps from "where is it?" to "got it back".</p></div></div>
+      <div class="steps">
+        <div class="step"><div class="step-no">1</div><h3>Create an account</h3><p>Register with your college email and student ID so reports stay trustworthy.</p></div>
+        <div class="step"><div class="step-no">2</div><h3>Report the item</h3><p>Describe what you lost or found, add a photo and tell us where and when.</p></div>
+        <div class="step"><div class="step-no">3</div><h3>Review possible matches</h3><p>The portal compares reports and suggests possible matches for you to verify.</p></div>
+        <div class="step"><div class="step-no">4</div><h3>Recover and close</h3><p>Meet the other student, collect the item and mark the report as recovered.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Portal statistics">
+    <div class="container stats-grid">
+      <div><div class="stat-num" id="statLost">0</div><div class="stat-label">Items still lost</div></div>
+      <div><div class="stat-num" id="statFound">0</div><div class="stat-label">Items waiting to be claimed</div></div>
+      <div><div class="stat-num" id="statResolved">0</div><div class="stat-label">Items recovered</div></div>
+      <div><div class="stat-num" id="statUsers">0</div><div class="stat-label">Registered students</div></div>
+    </div>
+  </section>
+</main>
+<div id="footer"></div>
+<script src="/js/app.js"></script>
+<script src="/js/home.js"></script>
+</body>
+</html>
